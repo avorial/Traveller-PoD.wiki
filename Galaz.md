@@ -27,7 +27,6 @@ Galaz
 * C
 ** A research city only run by robots that do not have the AI ability to deal with the problems they are facing, the infection started here and the AI's killed all the humans, Trying to cleanse the world
 ![Galaz D](https://user-images.githubusercontent.com/65983414/193094577-5268c0f7-31ea-478a-9b36-f7f0f66afb80.jpg)
-![Galaz D](https://user-images.githubusercontent.com/65983414/193095686-a14d0e6a-89cf-4093-b0e1-6caa77ccec7a.jpg)
 * D
 ** Terraforming failure, this is a massive plantary disruption. if players get too close, Zed will take over the ship for compantacy in the crew.
 ![Galaz D1](https://user-images.githubusercontent.com/65983414/193095637-d7f11bce-d7c5-4204-a1a8-2dc4d11a8134.jpg)
