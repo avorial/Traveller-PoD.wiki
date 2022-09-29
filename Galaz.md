@@ -20,10 +20,16 @@ Galaz
 ![Galaz B1](https://user-images.githubusercontent.com/65983414/193092341-89303ef7-7158-4f5c-830a-4a6506800f4d.jpg)
 * B-1 (Moon)
 ** A group of humans who were the servants of the rich for this water planet, they built homes but don't know there is a genetic trap in them.
-
+![Galaz B2](https://user-images.githubusercontent.com/65983414/193094357-20169484-a4c8-42b0-ba70-e603e6cb8307.jpg)
 * B-2 (Moon)
-
+** A pleasure planet, that was the height of the nobles, as they experimented in genetic manipulation. All the nobles became infected over time and their main goal is to infect the players.
+![Galaz C](https://user-images.githubusercontent.com/65983414/193094379-975d868b-1fc5-4367-95cf-4b67ff463edb.jpg)
 * C
-
+** A research city only run by robots that do not have the AI ability to deal with the problems they are facing, the infection started here and the AI's killed all the humans, Trying to cleanse the world
+![Galaz D](https://user-images.githubusercontent.com/65983414/193094577-5268c0f7-31ea-478a-9b36-f7f0f66afb80.jpg)
+![Galaz D](https://user-images.githubusercontent.com/65983414/193095686-a14d0e6a-89cf-4093-b0e1-6caa77ccec7a.jpg)
 * D
+** Terraforming failure, this is a massive plantary disruption. if players get too close, Zed will take over the ship for compantacy in the crew.
+![Galaz D1](https://user-images.githubusercontent.com/65983414/193095637-d7f11bce-d7c5-4204-a1a8-2dc4d11a8134.jpg)
 * D-1 (Moon)
+** Floating Palace building station. The workers all fled as the system was being over run. The players can either try to do it's emergency placement (1 in 6 it will teleport to a sindal planet) or try to repair it here before jumps. (Every year of repair gives it a +1 on the roll to survive placement)
