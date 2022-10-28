@@ -8,3 +8,4 @@ Welcome to the Traveller-PoD wiki!
 * [[Plots]]
 
 * Key [[Planets]]
+* Key [[NPCs]]
